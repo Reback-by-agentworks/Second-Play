@@ -1,0 +1,16 @@
+# Large binaries / third-party bundles / local backups
+*.AppImage
+*.asi
+*.dll
+*.exe
+*.a
+build/
+saves-backup-*/
+4PlayersCoop-*/
+VISE-Linux-Runner-Bundle-*/
+Dosya konumu
+
+# Logs and local artifacts
+*.log
+*.tmp
+.DS_Store
