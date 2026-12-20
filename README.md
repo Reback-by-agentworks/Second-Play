@@ -52,3 +52,5 @@ Copy `build/SecondPlay.asi` and `SecondPlay.ini` into your `larp/bin/plugins/` d
 4. **Frame Generation:** Built-in FG (FSR/XeFG) runs before `Present()` and interpolates between P1 and P2 frames. External post-composite FG (e.g., `lsfg-vk`) is the recommended path.
 5. **Story Missions:** Open-world roaming works well; scripted story missions assume a single player entity.
 6. **LOD Distance:** Far-separated characters drop to lower LOD because engine streaming focuses on P1.
+7. **P1 Weapons & Vehicles:** P1 can currently only draw weapons inside vehicles, and P2 can only enter vehicles as a passenger after P1 gets in.
+8. **Occasional Camera Swapping & Visual Quality:** P1 and P2 cameras can occasionally swap places during heavy frame-pacing spikes, and overall visual quality/sharpness is degraded under split-screen (reduced render resolution + disabled motion blur/VRS).
